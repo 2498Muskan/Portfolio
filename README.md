@@ -4,7 +4,7 @@ Welcome to my personal portfolio website! This portfolio showcases my technical 
 
 ## 🚀 Live Demo
 
-🔗 **Portfolio:https://2498muskan.github.io/Portfolio/
+🔗 **Portfolio:https:https://2498muskan.github.io/Portfolio/
 ---
 
 ## 📖 About
