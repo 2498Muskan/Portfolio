@@ -1,15 +1,20 @@
-# 🌐 Personal Portfolio
+# 🌐 Personal Portfolio Website
 
-Welcome to my personal portfolio website! This portfolio showcases my technical skills, projects, certifications, internship experience, and contact information. It reflects my journey as a Computer Science Engineering student and aspiring Full Stack Developer.
+Welcome to my personal portfolio! I am **P. Md. Muskan**, a Computer Science and Engineering undergraduate and aspiring **Full Stack Developer**. This portfolio showcases my technical skills, development projects, certifications, internship experiences, and professional journey.
 
 ## 🚀 Live Demo
 
-🔗 **Portfolio:https:https://2498muskan.github.io/Portfolio/
+🔗 **[Visit My Portfolio](https://2498muskan.github.io/Portfolio/)**
+
 ---
 
-## 📖 About
+## 📖 About Me
 
-This portfolio is designed to present my professional profile, highlight my development projects, and demonstrate my technical expertise. It includes information about my skills, certifications, internship experience, and projects developed using modern web technologies.
+I am passionate about Full Stack Web Development, Artificial Intelligence, and building practical software solutions.
+
+My technical experience includes PHP, Laravel, MySQL, JavaScript, React, Python, and other modern development technologies.
+
+This portfolio provides an overview of my academic background, technical expertise, projects, achievements, and professional interests.
 
 ---
 
@@ -17,23 +22,31 @@ This portfolio is designed to present my professional profile, highlight my deve
 
 - 🏠 Responsive Home Page
 - 👩‍💻 About Me Section
-- 💡 Technical Skills
+- 💡 Technical Skills Showcase
 - 📂 Featured Projects
-- 🏆 Certifications & Internship
-- 📞 Contact Form
-- 📄 Download Resume
-- 📱 Fully Responsive Design
-- 🎨 Modern UI/UX
+- 🏆 Certifications and Achievements
+- 💼 Internship Experience
+- 📞 Contact Form with EmailJS
+- 📄 Resume Download
+- 📱 Mobile-Friendly Responsive Design
+- 🎨 Modern and Interactive UI/UX
 
 ---
 
 ## 🛠️ Technologies Used
 
+**Frontend Development**
 - HTML5
 - CSS3
 - JavaScript
-- Font Awesome
 - Responsive Web Design
+
+**Libraries and Tools**
+- Font Awesome
+- EmailJS
+- Git
+- GitHub
+- Visual Studio Code
 
 ---
 
@@ -41,56 +54,93 @@ This portfolio is designed to present my professional profile, highlight my deve
 
 ```text
 Portfolio/
-│── index.html
-│── style.css
-│── script.js
-│── assets/
-│── images/
-│── certificates/
-│── resume/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── assets/
+│   ├── images/
+│   ├── certificates/
+│   └── resume/
+│
 └── README.md
 ```
 
 ---
 
-
 ## 📌 Featured Projects
 
-- **HR Management System**
-- **Personal Portfolio Website**
-- **Sketch Generator**
-- **Student Marks Management System**
+### 1. HR Management System
+- Developed a web-based HR management platform.
+- Includes employee management, attendance tracking, leave management, and payroll-related activities.
+- **Technologies:** Laravel, PHP, MySQL, Bootstrap.
+
+### 2. Department Management System
+- Developed a platform to digitalize college department operations.
+- Implemented role-based access for Admin, HOD, Faculty, Students, and Lab Faculty.
+- **Technologies:** PHP, MySQL, JavaScript, Bootstrap.
+
+### 3. SmartBite
+- Developed an ingredient-based recipe recommendation application with AI-driven smart food features.
+- **Technologies:** Python, PHP, MySQL, AI.
+
+### 4. Smart Attendance
+- Built a web-based application for digital attendance tracking and management.
+- **Technologies:** React, Node.js, MySQL.
+
+### 5. LiveSketch Animation Generator
+- Developed a computer vision application that converts images into pencil-sketch effects and animations.
+- **Technologies:** Python, OpenCV, NumPy, Tkinter.
+
+### 6. College Event Management System
+- Built a web application to simplify college event organization and management.
+- **Technology:** JavaScript.
+
+### 7. Smart College Network
+- Developed a project exploring networking concepts, routing algorithms, and network simulations.
+- **Technologies:** Python, Flask.
 
 ---
 
-## 🏆 Certifications
+## 💼 Internship Experience
 
-- AI-Powered Software & Marketing Internship – Mind Merge Soft Tech Pvt. Ltd.
-- Python Certification – HackerRank
-- Artificial Intelligence – Simplilearn
-- AWS Cloud Adoption Framework
+- **Web Development Internship** – CodSoft
+- **AI-Powered Software & Marketing Internship** – Mind Merge Soft Tech Pvt. Ltd.
+
+---
+
+## 🏆 Certifications & Achievements
+
+- AI for Business Professionals – HP LIFE Foundation
+- AWS Cloud Adoption Framework – AWS / Simplilearn
+- Introduction to Artificial Intelligence – Simplilearn
+- Introduction to Cloud Computing – Simplilearn
 - Business Intelligence Fundamentals – Simplilearn
-- Cloud Computing – Simplilearn
-- Joy of Computing Using Python – NPTEL
+- Python (Basic) – HackerRank
+- The Joy of Computing using Python – NPTEL
+- INSPIRE MANAK Award – 2021 and 2022
 
 ---
 
 ## 📬 Contact
 
-📧 Email: rafimuskan27@gmail.com
+Feel free to connect with me!
 
-💼 LinkedIn: https://www.linkedin.com/in/mohammed-muskan-5b442132b
-
-💻 GitHub:https://github.com/2498Muskan
-
----
-
-## 🤝 Contributing
-
-Suggestions and feedback are always welcome. Feel free to fork this repository, create an issue, or submit a pull request.
+- 📧 **Email:** [rafimuskan27@gmail.com](mailto:rafimuskan27@gmail.com)
+- 💼 **LinkedIn:** [Mohammed Muskan](https://www.linkedin.com/in/mohammed-muskan-5b442132b)
+- 💻 **GitHub:** [2498Muskan](https://github.com/2498Muskan)
+- 🌐 **Portfolio:** [Visit Website](https://2498muskan.github.io/Portfolio/)
 
 ---
 
+## 🤝 Feedback & Contributions
+
+Suggestions, feedback, and improvements are always welcome!
+
+Feel free to fork this repository, open an issue, or submit a pull request.
+
+---
 ## 📄 License
 
 This project is open-source and available under the **MIT License**.
